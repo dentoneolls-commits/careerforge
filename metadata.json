@@ -1,0 +1,6 @@
+{
+  "name": "CareerForge AI",
+  "description": "AI Resume Rewriter, ATS Scanner, Cover Letter Generator, and Interview Prep Studio designed to get job seekers hired faster.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

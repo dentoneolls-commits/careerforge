@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#0F172A" />
+  <rect x="36" y="36" width="440" height="440" rx="84" stroke="#1E293B" stroke-width="8" />
+  <!-- Document Frame -->
+  <path
+    d="M156 124C156 110.745 166.745 100 180 100H292L364 172V388C364 401.255 353.255 412 340 412H180C166.745 412 156 401.255 156 388V124Z"
+    fill="#1E293B"
+    stroke="#3B82F6"
+    stroke-width="14"
+    stroke-linejoin="round"
+  />
+  <path d="M292 100V172H364" stroke="#3B82F6" stroke-width="14" stroke-linejoin="round" />
+  <!-- Resume Lines -->
+  <rect x="196" y="206" width="120" height="18" rx="9" fill="#E2E8F0" />
+  <rect x="196" y="246" width="92" height="14" rx="7" fill="#94A3B8" />
+  <!-- Verified Emerald Checkmark Badge -->
+  <circle cx="328" cy="340" r="64" fill="#10B981" stroke="#0F172A" stroke-width="14" />
+  <path
+    d="M298 340L319 361L360 318"
+    stroke="#FFFFFF"
+    stroke-width="16"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
